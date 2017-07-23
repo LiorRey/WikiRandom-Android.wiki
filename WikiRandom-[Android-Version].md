@@ -18,12 +18,12 @@ In addition, there is a high-score leaderboard - showing the top 10 scorers of W
 
 Here are some screenshots from WikiRandom:
 
-[[https://github.com/LiorRey/WikiRandom-Android/blob/master/WikiRandom%20-%20iOS%20-%20Screenshot%201.png]]
+[[https://github.com/LiorRey/WikiRandom-Android/blob/master/WikiRandom%20-%20Android%20-%20Screenshot%201.png]]
 
 ***
 
-[[https://github.com/LiorRey/WikiRandom-Android/blob/master/WikiRandom%20-%20iOS%20-%20Screenshot%202.png]]
+[[https://github.com/LiorRey/WikiRandom-Android/blob/master/WikiRandom%20-%20Android%20-%20Screenshot%202.png]]
 
 ***
 
-[[https://github.com/LiorRey/WikiRandom-Android/blob/master/WikiRandom%20-%20iOS%20-%20Screenshot%203.png]]
+[[https://github.com/LiorRey/WikiRandom-Android/blob/master/WikiRandom%20-%20Android%20-%20Screenshot%203.png]]
